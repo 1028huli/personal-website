@@ -8,6 +8,10 @@ ai.hututu.pw {
 	import portfolio
 }
 
+http://117.72.121.24 {
+	import portfolio
+}
+
 http://127.0.0.1:8173 {
 	bind 127.0.0.1
 	import portfolio
