@@ -1,0 +1,17 @@
+.DS_Store
+/dist/
+/.env
+/.env.*
+
+# 本机保留的旧版简历和未采用的模板素材
+/assets/huli-resume.pdf
+/assets/astronaut.webp
+/assets/bosshunter-demo.mp4
+/assets/bosshunter-preview.webp
+/assets/earth-map.webp
+/assets/neural-knot.webp
+/assets/oou-planet.webp
+/assets/orbis-world.webp
+/assets/planet-boss.webp
+/assets/planet-video.webp
+/assets/satellite.webp

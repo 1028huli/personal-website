@@ -1,0 +1,14 @@
+(portfolio) {
+	root * /srv/huli-portfolio/current
+	encode zstd gzip
+	file_server
+}
+
+ai.hututu.pw {
+	import portfolio
+}
+
+http://127.0.0.1:8173 {
+	bind 127.0.0.1
+	import portfolio
+}
